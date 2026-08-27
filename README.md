@@ -124,8 +124,8 @@ All models were evaluated on an isolated test set (20% hold-out, stratified spli
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Apaaarthe19/Heart-Disease-Prediction.git
+cd Heart-Disease-Prediction
 ```
 
 ### 2. Create and Activate Virtual Environment
